@@ -1,0 +1,254 @@
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 8rem 2rem 4rem;
+}
+
+.heroBackground {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.gradient1 {
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.3) 0%, transparent 70%);
+    animation: float 8s ease-in-out infinite;
+}
+
+.gradient2 {
+    position: absolute;
+    bottom: -30%;
+    left: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(236, 72, 153, 0.3) 0%, transparent 70%);
+    animation: float 10s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-30px);
+    }
+}
+
+.heroContent {
+    max-width: 1400px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.heroText h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.animatedWord {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: glow 2s ease-in-out infinite;
+}
+
+@keyframes glow {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+}
+
+.heroText p {
+    font-size: 1.2rem;
+    color: var(--text-gray);
+    margin-bottom: 2.5rem;
+    line-height: 1.6;
+}
+
+.ctaButton {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: var(--gradient);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);
+    transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+    box-shadow: 0 15px 40px rgba(139, 92, 246, 0.5);
+}
+
+/* Logo Container Styles */
+
+
+.logoGlow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background: var(--gradient);
+    border-radius: 50%;
+    opacity: 0.15;
+    filter: blur(60px);
+    z-index: 0;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.15;
+    }
+
+    50% {
+        transform: translate(-50%, -50%) scale(1.1);
+        opacity: 0.25;
+    }
+}
+
+.logoImage {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    display: block;
+    margin: 0 auto 2rem;
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 10px 30px rgba(139, 92, 246, 0.4));
+}
+
+.logoDetails {
+    position: relative;
+    z-index: 1;
+    padding-top: 1rem;
+    border-top: 2px solid rgba(139, 92, 246, 0.2);
+}
+
+.logoDetails h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.logoDetails p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+/* Scroll Indicator */
+.scrollIndicator {
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.mouse {
+    width: 28px;
+    height: 45px;
+    border: 2px solid rgba(139, 92, 246, 0.5);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+}
+
+.wheel {
+    width: 4px;
+    height: 8px;
+    background: var(--gradient);
+    border-radius: 2px;
+}
+
+/* Responsive Styles */
+@media (max-width: 968px) {
+    .heroContent {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .heroText h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero {
+        padding: 6rem 1.5rem 3rem;
+    }
+
+    .logoImage {
+        max-width: 280px;
+    }
+
+    .logoContainer {
+        padding: 2rem;
+    }
+
+    .logoDetails h3 {
+        font-size: 1.5rem;
+    }
+
+    .logoDetails p {
+        font-size: 1rem;
+    }
+
+    .scrollIndicator {
+        bottom: 2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .heroText h1 {
+        font-size: 2rem;
+    }
+
+    .heroText p {
+        font-size: 1rem;
+    }
+
+    .ctaButton {
+        padding: 0.9rem 2rem;
+        font-size: 1rem;
+    }
+
+    .logoImage {
+        max-width: 220px;
+    }
+}

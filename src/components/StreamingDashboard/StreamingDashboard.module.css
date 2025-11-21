@@ -1,0 +1,208 @@
+.dashboard {
+    padding: 6rem 2rem;
+    background: linear-gradient(180deg, var(--dark-bg) 0%, rgba(26, 26, 26, 0.5) 100%);
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.textContent h2 {
+    font-size: 2.8rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.textContent h2 span {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.description {
+    font-size: 1.15rem;
+    color: var(--text-gray);
+    line-height: 1.7;
+    margin-bottom: 3rem;
+}
+
+.features {
+    margin-bottom: 3rem;
+}
+
+.feature {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    align-items: flex-start;
+}
+
+.icon {
+    font-size: 2.5rem;
+    flex-shrink: 0;
+}
+
+.feature h4 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-white);
+}
+
+.feature p {
+    color: var(--text-gray);
+    line-height: 1.5;
+}
+
+.pricing {
+    background: rgba(26, 26, 26, 0.6);
+    border: 2px solid rgba(139, 92, 246, 0.3);
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.priceTag {
+    margin-bottom: 0.5rem;
+}
+
+.priceAmount {
+    font-size: 3.5rem;
+    font-weight: 800;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.priceCurrency {
+    font-size: 1.8rem;
+    color: var(--text-gray);
+    margin-left: 0.5rem;
+}
+
+.oneTime {
+    color: var(--primary-purple);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.ctaButton {
+    display: inline-block;
+    padding: 1.2rem 3rem;
+    background: var(--gradient);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.15rem;
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);
+    transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+    box-shadow: 0 15px 40px rgba(139, 92, 246, 0.5);
+}
+
+.imageWrapper {
+    position: relative;
+}
+
+.imageWrapper img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.imageGlow {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+    background: var(--gradient);
+    border-radius: 20px;
+    z-index: -1;
+    opacity: 0.2;
+    filter: blur(40px);
+}
+
+@media (max-width: 968px) {
+    .content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .textContent h2 {
+        font-size: 2.2rem;
+    }
+}
+
+.icon {
+    font-size: 2.5rem;
+    color: var(--primary-pink);
+    flex-shrink: 0;
+}
+
+.buttonGroup {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.demoButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1.2rem 2.5rem;
+    background: rgba(26, 26, 26, 0.8);
+    border: 2px solid var(--primary-purple);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.15rem;
+    transition: all 0.3s ease;
+}
+
+.demoButton:hover {
+    background: rgba(139, 92, 246, 0.2);
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);
+}
+
+.ctaButton {
+    display: inline-block;
+    padding: 1.2rem 3rem;
+    background: var(--gradient);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.15rem;
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .buttonGroup {
+        flex-direction: column;
+    }
+
+    .demoButton,
+    .ctaButton {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+}

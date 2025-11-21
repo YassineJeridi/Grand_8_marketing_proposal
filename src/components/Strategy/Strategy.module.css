@@ -1,0 +1,205 @@
+.strategy {
+    padding: 6rem 2rem;
+    background: linear-gradient(180deg, rgba(26, 26, 26, 0.5) 0%, var(--dark-bg) 100%);
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.header h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.header h2 span {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.header p {
+    font-size: 1.2rem;
+    color: var(--text-gray);
+}
+
+.platformsSection {
+    margin-bottom: 5rem;
+}
+
+.platformsSection h3 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.platformsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.platformCard {
+    background: rgba(26, 26, 26, 0.6);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(139, 92, 246, 0.2);
+    border-radius: 20px;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.platformCard:hover {
+    border-color: rgba(236, 72, 153, 0.6);
+    box-shadow: 0 15px 40px rgba(236, 72, 153, 0.3);
+}
+
+.platformIcon {
+    font-size: 4rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.platformCard h4 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.platformCard ul {
+    list-style: none;
+    padding: 0;
+}
+
+.platformCard li {
+    padding: 0.7rem 0;
+    color: var(--text-gray);
+    font-size: 1.05rem;
+}
+
+.adsSection {
+    background: rgba(26, 26, 26, 0.6);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    border-radius: 20px;
+    padding: 3rem;
+    margin-bottom: 5rem;
+}
+
+.adsSection h3 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.adsIntro {
+    text-align: center;
+    color: var(--text-gray);
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.adsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 1.5rem;
+}
+
+.adItem {
+    background: rgba(139, 92, 246, 0.1);
+    border-left: 4px solid var(--primary-purple);
+    padding: 1.5rem;
+    border-radius: 10px;
+    color: var(--text-white);
+    font-size: 1.05rem;
+    transition: all 0.3s ease;
+}
+
+.adItem:hover {
+    background: rgba(139, 92, 246, 0.2);
+    transform: translateX(10px);
+}
+
+.contentSection h3 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.contentGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.contentItem {
+    background: var(--gradient);
+    border-radius: 15px;
+    padding: 2.5rem;
+    text-align: center;
+}
+
+.contentItem h4 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.contentItem p {
+    opacity: 0.95;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .header h2 {
+        font-size: 2.2rem;
+    }
+
+    .adsGrid,
+    .platformsGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.platformIcon {
+    font-size: 4rem;
+    color: #EC4899;
+    margin-bottom: 1rem;
+}
+
+.adItem {
+    background: rgba(139, 92, 246, 0.1);
+    border-left: 4px solid var(--primary-purple);
+    padding: 1.5rem;
+    border-radius: 10px;
+    color: var(--text-white);
+    font-size: 1.05rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.adIcon {
+    font-size: 1.8rem;
+    color: var(--primary-pink);
+    flex-shrink: 0;
+}
+
+.contentIcon {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 1rem;
+}

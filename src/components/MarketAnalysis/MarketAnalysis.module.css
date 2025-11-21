@@ -1,0 +1,251 @@
+.marketAnalysis {
+    padding: 6rem 2rem;
+    background: var(--dark-bg);
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.header h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.header h2 span {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.header p {
+    font-size: 1.2rem;
+    color: var(--text-gray);
+}
+
+.chartSection {
+    background: rgba(26, 26, 26, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    border-radius: 20px;
+    padding: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.chartSection h3 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.creatorsSection {
+    margin: 4rem 0;
+}
+
+.creatorsSection h3 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.creatorsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 2rem;
+}
+
+.creatorCard {
+    background: rgba(26, 26, 26, 0.6);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    border-radius: 15px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.creatorCard:hover {
+    border-color: rgba(236, 72, 153, 0.5);
+    box-shadow: 0 10px 30px rgba(236, 72, 153, 0.2);
+}
+
+.creatorCard h4 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary-pink);
+}
+
+.platform {
+    color: var(--primary-purple);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.stats {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.focus {
+    color: var(--text-gray);
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.swotSection {
+    margin: 4rem 0;
+}
+
+.swotSection h3 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.swotGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.swotCard {
+    background: rgba(26, 26, 26, 0.6);
+    border-radius: 15px;
+    padding: 2rem;
+    border: 2px solid;
+}
+
+.swotCard h4 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.swotCard ul {
+    list-style: none;
+    padding: 0;
+}
+
+.swotCard li {
+    padding: 0.7rem 0;
+    color: var(--text-gray);
+    line-height: 1.5;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.swotCard li:last-child {
+    border-bottom: none;
+}
+
+.strengths {
+    border-color: #10B981;
+}
+
+.strengths h4 {
+    color: #10B981;
+}
+
+.weaknesses {
+    border-color: #F59E0B;
+}
+
+.weaknesses h4 {
+    color: #F59E0B;
+}
+
+.opportunities {
+    border-color: #3B82F6;
+}
+
+.opportunities h4 {
+    color: #3B82F6;
+}
+
+.threats {
+    border-color: #EF4444;
+}
+
+.threats h4 {
+    color: #EF4444;
+}
+
+.statsRow {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.statCard {
+    background: var(--gradient);
+    border-radius: 20px;
+    padding: 2.5rem;
+    text-align: center;
+}
+
+.statCard h4 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.statCard p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .header h2 {
+        font-size: 2.2rem;
+    }
+
+    .swotGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.creatorHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.instagramIcon {
+    font-size: 2.5rem;
+    color: #E1306C;
+}
+
+.handle {
+    color: var(--text-gray);
+    font-size: 0.9rem;
+    margin-top: 0.3rem;
+}
+
+.viewProfileBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    background: linear-gradient(135deg, #833AB4 0%, #E1306C 50%, #FD1D1D 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+}
+
+.viewProfileBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(225, 48, 108, 0.4);
+}
