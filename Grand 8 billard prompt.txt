@@ -1,0 +1,258 @@
+create a marketing proposal for makrting proposal for billard live stream for Salle le Grand 8 billard .
+
+talk about the event and do it's promotion
+
+navbar : 
+Home AboutREDIX why us MarketAnalysis Strategy Packages Contact
+
+
+
+Hero :
+motivational sentence animated and attractive
+
+
+
+why us : 
+what we do 
+
+
+
+
+MarketAnalysis : 
+
+chart and market analysis 
+
+do a market research about people who create  this type of videos that focus on plates and show how to prepare them and make them looks so good ( do a reach in tunisia and world wide )
+
+do also the SWOT Analysis
+
+- add in the Market Analysis EXEMPLE for people or billard tournement videos who do this type of content .
+
+
+
+
+
+
+
+
+Marketing Strategy : 
+
+we will be posting in 3 differant social media platforms 
+
+tikotk / facebook / instagram 
+
+  Meta Ads Strategy : 
+
+  we will be using some advanced settings for social media and ads compains
+
+
+
+Packages : 
+
+1 : 
+
+BASIC
+Gestionnaire de publicités professionnel pour un siblage professionelle 
+1 session de tournage vidéo
+2 vidéos avec montage professionelle
+Création de feuille de route de contenu
+Sponsoring Meta Ads 20$
+Développement de stratégie marketing
+Analyse des horaires de publication optimaux
+
+prix 290 TND
+
+
+
+
+
+2 : 
+
+
+MOST POPLUAR
+Gestionnaire de publicités professionnel
+1 session de tournage vidéo
+4 vidéos avec montage professionelle
+Création de feuille de route de contenu
+Sponsoring Meta Ads 40$
+Développement de stratégie marketing
+Analyse des horaires de publication optimaux
+Surveillance et reporting des réseaux sociaux
+
+prix 460 TND
+
+
+
+
+
+3 : 
+
+ULTIMATE 
+Gestionnaire de publicités professionnel
+2 session de tournage vidéo
+10 vidéos avec montage professionelle
+Création de feuille de route de contenu
+Sponsoring Meta Ads 60$
+Scripting + idées de vidéos (guidance Redix)
+Téléchargement de contenu et gestion des réseaux sociaux
+Vous répondez uniquement aux messages et commentaires
+Développement de stratégie marketing
+Analyse des horaires de publication optimaux
+Surveillance et reporting des réseaux sociaux
+
+prix 850 TND
+
+
+
+
+
+For the most popular package we offre FREE website for more reach and profesional you can list all your information
+
+ 
+
+( list the advantage of having a website , people can subscribe for the event .... ) 
+
+
+Website Hosting
+Website hosting is not included in the packages above
+40 TND/ month
+or
+199 TND/ year
+
+
+
+
+
+DO NOT SET THE SENTENSE AS IT IS MAKE IT BETTER : 
+
+we have a streaming dashboard for sell where you can manage all you stream by that dashboard 
+
+
+
+for 199 TND for ever that run in local 
++ full guide for setup  
+
+
+
+
+
+
+
+
+
+call to action 
+
+
+
+
+
+
+link the form to this telegram channel 
+use /utils/sendtotelegram.js
+# Telegram Bot Configuration
+VITE_TELEGRAM_BOT_TOKEN=8301787587:AAGiIblG1gLO29zEnJIExQh_6K2NNU7LlDA
+VITE_TELEGRAM_CHAT_ID=-4795125050
+
+
+
+
+Contact
+
+
+
+Redix Digital Solutions logo
+
+Redix
+
+Digital Solutions
+
+Your Growth, Our Strategy
+
+
+
+Redix Digital Solution helps brands grow with tailored digital strategies, creative content, and innovative technology that deliver measurable results.
+
+
+
+Follow Us
+
+Contact Information
+
+Smart Technopark Manouuba, Tunisia
+
+contact@redixsolutions.pro
+
+redixsolutions.pro
+
++216 92 861 655
+
+Services
+
+Social Media Marketing
+
+Branding & Design
+
+Content Creation
+
+Web & Mobile Development
+
+Digital Advertising
+
+SEO Optimization
+
+Event Coverage
+
+Video Production
+
+Quick Links
+
+About Us
+
+Portfolio
+
+Market Analysis
+
+Strategy
+
+Packages
+
+Main Website
+
+© 2025 Redix Digital Solutions. All rights reserved.
+
+
+
+Prepared for professional Grand 8 billard . 
+
+
+
+
+
+- Make the styling to match redix digital solutions graphic colors use the purple , pink , white and black 
+
+
+create this poposal make it attractive design modern and responsive for the mobile devices 
+
+don't use a lot of content and use valuable ; us attractive words , make everything clear for the client
+
+use animation to enhance the user experience 
+
+
+
+
+USE MODULARE CSS FOR all the components 
+
+
+
+
+give me the full code of all files 
+
+
+give me step by step how to setup this project from the react project creation
+
+
+
+note Streaming dashboard and redix logo are in the public folder 
+public/redix.png
+public/streaming_dashboard.png
+
